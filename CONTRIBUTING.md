@@ -1,53 +1,48 @@
 # Contributing
 
-## 0. Requirements
+## Rules
+
+- **Every pull request has a GitHub issue.** Search the existing issues first. When no
+  issue exists, open one, and then link it in the pull request with `Fixes #123`. The issue
+  is where we agree on the problem before somebody reviews a solution.
+- **Create your branch from `main`.**
+- **The title of the pull request is a [conventional commit]**, such as
+  `fix: fix the return type of GetCarriers`. We squash a pull request into one commit.
+  The release tooling reads the title to make the release and the changelog.
+- **Run the tests before you open the pull request.** A pull request with a failed test is
+  not reviewed.
+
+## Set up the project
+
+You need:
 
 - Node.js 24, version 24.21 or later
 - pnpm 12, version 12.11 or later
-- No Volta on your machine. Its `yarn` does not go through corepack, so the `packageManager` field in `package.json`
-  does not stop it.
+- No Volta on your machine. Its `yarn` does not go through corepack, so the `packageManager`
+  field in `package.json` does not stop it.
 
-## 1. Basics
+Fork this repository, clone it to your machine and install the dependencies:
 
-- Fork this repository and clone it to your machine
-- Install dependencies using pnpm:
-  ```bash
-  pnpm install
-  ```
+```shell
+pnpm install
+```
 
-## 2. Make your changes
+Build the package with `pnpm build`.
 
-- Try to conform to our code style. Make sure to enable ESLint in your editor.
-- You should make only one change in each branch.
+Enable ESLint in your editor. `.eslintrc.cjs` holds the ESLint config.
 
-## 3. Add or update tests
+`.claude/settings.json` turns on the Claude Code plugin `external-integrations-basekit` for
+MyParcel developers. Only they can read the repository that holds it. For everyone else,
+Claude Code cannot load the plugin and works without it.
 
-Run tests with the following command:
+## Run the tests
 
-```bash
+```shell
+pnpm run typecheck
 pnpm test:coverage
 ```
 
-- Coverage % needs to be equal to or greater than that of the previous commit.
-- If you added a new file, the corresponding test(s) should go
-  inside `<filename>.spec.ts` in the same directory.
+Codecov checks the coverage of a pull request, and `codecov.yml` holds the target. A new
+file gets its tests in `<filename>.spec.ts` in the same directory.
 
-## 4. Commit
-
-Make as many commits as you'd like. We use [Conventional Commits]
-and [semantic-release] to simplify the process of releasing updates by
-automating release notes and changelogs based on the rules
-of [@commitlint/config-conventional].
-
-Your branch will be squashed into one single valid commit before merging.
-
-## 5. Create a pull request
-
-- Keep your pull requests focused on single subjects
-- Please explain what you changed and why
-- We will review your code and thoroughly test it before squashing and merging
-  your pull request
-
-[@commitlint/config-conventional]: https://github.com/conventional-changelog/commitlint
-[Conventional Commits]: https://www.conventionalcommits.org/en/v1.0.0/#summary
-[semantic-release]: https://github.com/semantic-release/semantic-release
+[conventional commit]: https://www.conventionalcommits.org/en/v1.0.0/#summary

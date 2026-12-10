@@ -6,10 +6,19 @@
 
 Official JavaScript SDK to connect to the MyParcel API via Node.js or browser.
 
+## Installation
+
+```shell
+pnpm add @myparcel-dev/sdk
+```
+
+You can also install it with `npm install @myparcel-dev/sdk` or `yarn add @myparcel-dev/sdk`.
+The package needs the Node.js version that `engines` in its `package.json` names.
+
 ## Documentation
 
 To the [documentation](https://developer.myparcel.nl/documentation/51.javascript-sdk.html).
 
 ## Contributing
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md).
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before you open an issue or a pull request.
