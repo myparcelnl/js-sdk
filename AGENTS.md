@@ -12,12 +12,12 @@
 
 ### MyParcel stack
 
-Several `myparcelnl` repositories use this package. A public API change breaks them.
+Several TypeScript and JavaScript projects use the JavaScript SDK. A changed export breaks them.
 
-| Repository                                                        | What this project uses it for       |
-| ----------------------------------------------------------------- | ----------------------------------- |
-| [`myparcelnl/constants`](https://github.com/myparcelnl/constants) | The IDs and names that the API uses |
-| [`myparcelnl/ts-utils`](https://github.com/myparcelnl/ts-utils)   | Shared TypeScript helpers           |
+| Repository                                                        | What this project uses it for                      |
+| ----------------------------------------------------------------- | -------------------------------------------------- |
+| [`myparcelnl/constants`](https://github.com/myparcelnl/constants) | The types of the IDs and names of the MyParcel API |
+| [`myparcelnl/ts-utils`](https://github.com/myparcelnl/ts-utils)   | Shared TypeScript helpers                          |
 
 ## Writing
 
