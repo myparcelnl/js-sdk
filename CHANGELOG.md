@@ -3,6 +3,8 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.1.11](https://github.com/myparcelnl/js-sdk/compare/v5.1.10...v5.1.11) (2026-12-10)
+
 ## [5.1.10](https://github.com/myparcelnl/js-sdk/compare/v5.1.9...v5.1.10) (2026-11-18)
 
 ### ⚠ BREAKING CHANGES
