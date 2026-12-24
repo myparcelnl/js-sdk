@@ -31,10 +31,6 @@ Build the package with `pnpm build`.
 
 Enable ESLint in your editor. `.eslintrc.cjs` holds the ESLint config.
 
-`.claude/settings.json` turns on the Claude Code plugin `external-integrations-basekit` for
-MyParcel developers. Only they can read the repository that holds it. For everyone else,
-Claude Code cannot load the plugin and works without it.
-
 ## Run the tests
 
 ```shell
@@ -44,5 +40,11 @@ pnpm test:coverage
 
 Codecov checks the coverage of a pull request, and `codecov.yml` holds the target. A new
 file gets its tests in `<filename>.spec.ts` in the same directory.
+
+## Using Claude
+
+`.claude/settings.json` turns on the Claude Code plugin `external-integrations-basekit` for
+MyParcel developers. Only they can read the repository that holds it. For everyone else,
+Claude Code cannot load the plugin and works without it.
 
 [conventional commit]: https://www.conventionalcommits.org/en/v1.0.0/#summary
